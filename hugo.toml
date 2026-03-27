@@ -1,0 +1,3 @@
+baseURL = 'https://XBlankZGap.github.io/backend-portfolio/'
+title = "Sophy's Backend Projects"
+theme = 'PaperMod'
